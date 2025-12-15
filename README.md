@@ -1,6 +1,6 @@
 Crypto Checkout Widget – Frontend Assessment
-Project Overview
 
+Project Overview
 This project implements a simple, embedded crypto checkout widget using Next.js and TypeScript, based closely on the provided Figma designs.
 The focus is on UI accuracy, responsive design, form state management, and interaction quality, rather than backend integration.
 
@@ -77,4 +77,4 @@ npm run dev
 
 Visit http://localhost:3000 to view the widget
 
-Live link: 
+live link :
