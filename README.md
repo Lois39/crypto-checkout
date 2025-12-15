@@ -1,36 +1,80 @@
-# Crypto Checkout Platform
+Crypto Checkout Widget – Frontend Assessment
+Project Overview
 
-## Getting Started
+This project implements a simple, embedded crypto checkout widget using Next.js and TypeScript, based closely on the provided Figma designs.
+The focus is on UI accuracy, responsive design, form state management, and interaction quality, rather than backend integration.
 
-First, run the development server:
+Screens Implemented
 
-```bash
+Payment Setup
+
+Amount input & “You receive” calculation
+
+“Pay from” / “Pay to” dropdown selectors
+
+Primary CTA button with disabled/loading states
+
+Dropdown states handled as interactive UI (collapsed/expanded)
+
+Recipient Details
+
+Collects recipient email and phone number
+
+Form validation for required fields
+
+Button enables only when inputs are valid
+
+Note: Although the Figma includes multiple frames for the payment setup step, these were treated as a single screen with interactive states, reflecting realistic checkout behavior.
+
+Technical Stack
+
+Next.js (App Router)
+
+TypeScript
+
+TailwindCSS for styling
+
+React state & controlled forms
+
+Mock data for payment rates and summaries
+
+Design & Implementation Notes
+
+Responsive: Mobile-first design, scales gracefully to desktop
+
+Components: Reusable and clean (InputField, SelectField, PrimaryButton, etc.)
+
+Interaction States: Disabled, loading, and error states for buttons/inputs
+
+Accessibility: Semantic HTML, proper labels, focus states
+
+Assumptions & Trade-offs
+
+No real crypto transactions or backend integration; all data is mocked
+
+Basic validation implemented, prioritizing speed and clarity over exhaustive checks
+
+Dropdown for “Pay from” / “Pay to” handled with simple state instead of complex abstractions
+
+Success screen and other optional screens omitted to focus on quality over quantity
+
+Setup Instructions
+
+Clone the repository:
+
+git clone <repo-url>
+
+
+Install dependencies:
+
+npm install
+
+
+Run the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Visit http://localhost:3000 to view the widget
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Live link: 
